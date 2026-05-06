@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+streamlit
+joblib
+xgboost
+lightgbm
+plotly
+imbalanced-learn
+python-multipart
+passlib[bcrypt]
+requests
